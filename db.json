@@ -1,0 +1,253 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "imageUrl": "https://images.pexels.com/photos/258174/pexels-photo-258174.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Morning Light",
+      "description": "The softness of a new day told through shadows and warm tones.",
+      "author": "Elena Mora",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/68.jpg",
+      "topic": "Light & Shadows"
+    },
+    {
+      "id": 2,
+      "imageUrl": "https://images.pexels.com/photos/262367/pexels-photo-262367.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "One Line",
+      "description": "A single horizon where sea and sky pause to breathe.",
+      "author": "Sarah Lin",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "topic": "Horizons"
+    },
+    {
+      "id": 3,
+      "imageUrl": "https://images.pexels.com/photos/6284230/pexels-photo-6284230.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "White Vessel",
+      "description": "Form and emptiness in ceramic stillness.",
+      "author": "Takuya H.",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/91.jpg",
+      "topic": "Objects"
+    },
+    {
+      "id": 4,
+      "imageUrl": "https://images.pexels.com/photos/669996/pexels-photo-669996.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Shadows on Paper",
+      "description": "How light sketches geometry on a blank page.",
+      "author": "Claire V.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/22.jpg",
+      "topic": "Light & Shadows"
+    },
+    {
+      "id": 5,
+      "imageUrl": "https://images.pexels.com/photos/3850213/pexels-photo-3850213.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "A Single Fold",
+      "description": "Linen, light, and the poetry of simplicity.",
+      "author": "Ana S.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/12.jpg",
+      "topic": "Textures"
+    },
+    {
+      "id": 6,
+      "imageUrl": "https://images.pexels.com/photos/5683006/pexels-photo-5683006.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Quiet Study",
+      "description": "A desk, a window, and the afternoon's slow work.",
+      "author": "Marcus W.",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/42.jpg",
+      "topic": "Spaces"
+    },
+    {
+      "id": 7,
+      "imageUrl": "https://images.pexels.com/photos/3136906/pexels-photo-3136906.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Pale Flora",
+      "description": "Dry stems arranged in soft, minimal silence.",
+      "author": "Yuki N.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/89.jpg",
+      "topic": "Nature"
+    },
+    {
+      "id": 8,
+      "imageUrl": "https://images.pexels.com/photos/4246228/pexels-photo-4246228.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Breathing Space",
+      "description": "An empty room learning to hold light.",
+      "author": "Iris Chen",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/28.jpg",
+      "topic": "Spaces"
+    },
+    {
+      "id": 9,
+      "imageUrl": "https://images.pexels.com/photos/1591447/pexels-photo-1591447.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Minimal Desk",
+      "description": "A clean workspace with only what matters.",
+      "author": "Liam Wong",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/67.jpg",
+      "topic": "Workspaces"
+    },
+    {
+      "id": 10,
+      "imageUrl": "https://images.pexels.com/photos/1578750/pexels-photo-1578750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Paper Boat",
+      "description": "One fold, one journey, one silent sea.",
+      "author": "Nina K.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/36.jpg",
+      "topic": "Objects"
+    },
+    {
+      "id": 11,
+      "imageUrl": "https://images.pexels.com/photos/2570920/pexels-photo-2570920.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Through the Window",
+      "description": "Light falling gently on an empty floor.",
+      "author": "Sofia R.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/76.jpg",
+      "topic": "Light & Shadows"
+    },
+    {
+      "id": 12,
+      "imageUrl": "https://images.pexels.com/photos/5449470/pexels-photo-5449470.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Empty Corridor",
+      "description": "Stillness between two walls of light.",
+      "author": "Zara A.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/95.jpg",
+      "topic": "Spaces"
+    },
+    {
+      "id": 13,
+      "imageUrl": "https://images.pexels.com/photos/4065876/pexels-photo-4065876.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Single Branch",
+      "description": "One line of nature against pale sky.",
+      "author": "Oliver T.",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/84.jpg",
+      "topic": "Nature"
+    },
+    {
+      "id": 14,
+      "imageUrl": "https://images.pexels.com/photos/3930474/pexels-photo-3930474.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Still Water",
+      "description": "A surface so calm it becomes glass.",
+      "author": "Maya J.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/53.jpg",
+      "topic": "Horizons"
+    },
+    {
+      "id": 15,
+      "imageUrl": "https://images.pexels.com/photos/7297699/pexels-photo-7297699.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Warm Geometry",
+      "description": "Shadows turning walls into gentle art.",
+      "author": "Clara F.",
+      "authorAvatar": "https://randomuser.me/api/portraits/women/61.jpg",
+      "topic": "Light & Shadows"
+    },
+    {
+      "id": 16,
+      "imageUrl": "https://images.pexels.com/photos/2456162/pexels-photo-2456162.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+      "title": "Last Page",
+      "description": "A book left open in soft daylight.",
+      "author": "Samuel G.",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/29.jpg",
+      "topic": "Objects"
+    },
+    {
+      "id": 17,
+      "author": "hanen",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/29.jpg",
+      "title": "Master Your Morning Routine in simple steps ",
+      "description": "Hello Everyone,\nStart each day with purpose using this visual guide. From hydration to deep focus blocks, these 7 steps will transform your productivity before 9 AM.",
+      "imageUrl": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "topic": "Productivity & Morning Habits"
+    }
+  ],
+  "users": [
+    {
+      "email": "user@example.com",
+      "password": "$2a$10$3Dv8iQLCRT3dY8qS5LvQF.ISSRt0t4z/ZWLZsuweiIx1TelItEdyG",
+      "id": 1
+    },
+    {
+      "email": "habebaahmed101@gmail.com",
+      "password": "$2a$10$pg3MeihS5L2QiYqRMV14vONs8l07s0y.Doh5eiVmGCSM5JIrpCsc2",
+      "username": "habeba",
+      "id": 2
+    },
+    {
+      "email": "hanen@gmail.com",
+      "password": "$2a$10$RxNTis/SM7CPkUnsCzTW1uKEVQBN1l2OzE9U5xTA6KuV9b6A8MK7W",
+      "username": "hanen",
+      "id": 3
+    },
+    {
+      "email": "habebaahme@gmail.com",
+      "password": "$2a$10$Ew8oWHnPTWZneBjnSQ8LWeGJOH/2TxPhr2HPq3F.ZKVoxmqpLukEm",
+      "username": "habeba",
+      "id": 4
+    },
+    {
+      "email": "habebachatgpt@gmail.com",
+      "password": "$2a$10$qmRhiqXdHM3a33PjlJpH3.Q3IcEffgSYoCEvPRDdiG9sDh.KoFOmy",
+      "username": "habeba",
+      "id": 5
+    },
+    {
+      "email": "omar@gmail.com",
+      "password": "$2a$10$FMdI2SO1Gc4XlgRd.oYOEeM8Comypbn6ZuUz/JQVfH8fOJ3b6Pli.",
+      "username": "Omar",
+      "id": 6
+    },
+    {
+      "email": "habeb@gmail.com",
+      "password": "$2a$10$hz4MTtv1iT96xtrPPvrJOe8LMAg0Wd/mP.k.5cQUN1DGp1aX43zmK",
+      "username": "habeba",
+      "id": 7
+    },
+    {
+      "email": "boody@gmail.com",
+      "password": "$2a$10$E6yIlQWIpCS2vBuqxh3s1..4XLX0G19yGr3/Z92Oo1Vg98RcEbMZW",
+      "username": "boody",
+      "id": 8
+    },
+    {
+      "email": "boodya@gmail.com",
+      "password": "$2a$10$q7BRVc/dWbCGLnptfKT/xeYblp7AsyR9.x9nSYgVuMLmXD23KNg.S",
+      "username": "boodyahmed",
+      "id": 9
+    },
+    {
+      "email": "habebainsight@gmail.com",
+      "password": "$2a$10$Ix1Sn8DWyYW0W240FODL5uumauLfF1PStg0FDl2WCLqkx4FB2ZFru",
+      "username": "habebaAhmed101",
+      "id": 10
+    },
+    {
+      "email": "habebaaaa@gmail.com",
+      "password": "$2a$10$xR6aXqXjxOF/XEK9Se8PqOE.Jh9/st6ZQyd394NVbnj53Gytij8jO",
+      "username": "habebainsight",
+      "id": 11
+    },
+    {
+      "email": "mory@gmail.com",
+      "password": "$2a$10$HC7rwHUKtIxDF7ybjKjiauRyJqK9FAYAv2o6NZj97tb0.BqF588Vm",
+      "username": "omar",
+      "id": 12
+    }
+  ],
+  "profiles": [
+    {
+      "id": 3,
+      "username": "hanen",
+      "email": "hanen@gmail.com",
+      "bio": "I like to make crochet dol",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/29.jpg"
+    },
+    {
+      "id": 8,
+      "username": "boody",
+      "email": "boody@gmail.com",
+      "bio": "I like gym and playing tennis",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/29.jpg"
+    },
+    {
+      "id": 10,
+      "username": "habebaAhmed101",
+      "email": "habebainsight@gmail.com",
+      "bio": "Hello , my name is habeba and I am a mearn stack developer",
+      "authorAvatar": "https://randomuser.me/api/portraits/men/29.jpg"
+    }
+  ]
+}

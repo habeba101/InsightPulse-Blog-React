@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  --primary-color: #121826;
+  --secondary-color: #4a6d8c;
+  --tertiary-color: #221605;
+  --neutral-color: #f9fafb;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+}
+
+.t1 {
+  color: var(--primary-color);
+}
+.t2 {
+  color: var(--secondary-color);
+}
+.t3 {
+  color: var(--tertiary-color);
+}
+.t4 {
+  color: var(--neutral-color);
+}
+.t5 {
+  color: #aaabac;
+}
+.t6 {
+  color: #45464c;
+}
+.bg1 {
+  background-color: var(--primary-color);
+}
+.bg2 {
+  background-color: var(--secondary-color);
+}
+.bg3 {
+  background-color: var(--tertiary-color);
+}
+.bg4 {
+  background-color: var(--neutral-color);
+}
+li:hover {
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+  text-decoration-color: black;
+  color: black;
+}
